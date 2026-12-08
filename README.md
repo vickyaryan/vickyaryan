@@ -39,6 +39,17 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
+## Live Platforms & Products
+
+- 🚀 [**SevaSquad**](https://sevasquad.in/) — Hyperlocal street-level transit branding (branded T-shirts, caps, auto & e-rickshaw ads) with Section 37(1) corporate tax benefits.
+- 👷 [**SevaSquad Chowk**](https://chowk.sevasquad.in/) — Direct Delhi-NCR labour chowk & verified trade workers directory (painters, plumbers, electricians, carpenters, rajmistri).
+- 🌐 [**Vicky Aryan Portfolio**](https://vickyaryan.com/) — Full-stack engineering portfolio, architecture showcase & contact hub.
+- 💪 [**GulpFit**](https://gulpfit.in/) — Clean Indian roasted Chana Sattu & plant protein nutrition.
+- 🤝 [**The GIW Foundation**](https://theglobalimpactwelfarefoundation.com/) — Grassroots child education, slum bridge schools, nutrition drives & 80G CSR impact.
+- 🎖️ [**TributeToHeroes**](https://tributetoheroes.in/) — Digital memorial honoring Indian Armed Forces gallantry awardees with verified citations.
+- 🛠️ [**FaltuWork**](https://faltuwork.com/) — Interactive web tools & developer utilities.
+- ✍️ [**PaidaQHua**](https://paidaqhua.com/) — Independent Hindi & digital culture publication.
+
 ## Featured Projects
 
 - 🔥 [Netflix-app-ui](https://github.com/vickyaryan/Netflix-app-ui) — UI clone and modern frontend interface.
